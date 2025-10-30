@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT-Driven Innovations for Sustainable Fisheries and Aquaculture</title>
+    <!-- Load Tailwind CSS from CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles and font setup */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc; /* Light, academic background */
+        }
+        .hero-bg {
+            background-color: #1a237e; /* Deep Navy Blue */
+            background-image: linear-gradient(135deg, #1a237e 0%, #00796b 100%);
+        }
+        .citation-box {
+            border-left: 4px solid #00a896; /* Teal accent */
+        }
+        .text-accent {
+            color: #00a896;
+        }
+        .hover-lift {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        /* Custom styling for the application table */
+        .custom-table th {
+            background-color: #e2e8f0; /* Light gray header */
+            color: #1a237e; /* Navy text */
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 2px solid #cbd5e1;
+        }
+        .custom-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #f1f5f9;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo/Title -->
+            <a href="#" class="text-3xl font-extrabold text-gray-900 flex items-center">
+                <span class="text-accent mr-2">AQUA</span><span class="text-gray-700">TECH</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#overview" class="text-gray-600 hover:text-accent font-semibold transition duration-150">Overview</a>
+                <a href="#applications" class="text-gray-600 hover:text-accent font-semibold transition duration-150">Applications</a>
+                <a href="#references" class="text-gray-600 hover:text-accent font-semibold transition duration-150">References</a>
+                <a href="#contact" class="text-white bg-accent hover:bg-teal-700 px-4 py-2 rounded-full font-bold transition duration-150 shadow-lg">Contact Author</a>
+            </nav>
+
+            <!-- Mobile Menu Button (Toggle via JS) -->
+            <button id="mobile-menu-button" class="md:hidden text-gray-700 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-4 space-y-2 bg-gray-50 border-t border-gray-200">
+            <a href="#overview" class="block text-gray-600 hover:bg-gray-200 p-2 rounded-md transition duration-150">Overview</a>
+            <a href="#applications" class="block text-gray-600 hover:bg-gray-200 p-2 rounded-md transition duration-150">Applications</a>
+            <a href="#references" class="block text-gray-600 hover:bg-gray-200 p-2 rounded-md transition duration-150">References</a>
+            <a href="#contact" class="block text-white bg-accent hover:bg-teal-700 p-2 rounded-md text-center transition duration-150">Contact Author</a>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section: Paper Title and Subtitle -->
+    <section class="hero-bg text-white py-20 md:py-32 rounded-b-3xl shadow-xl">
+        <div class="max-w-5xl mx-auto text-center px-4">
+            <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-4">
+                IoT-Driven Innovations for Sustainable Fisheries and Aquaculture
+            </h1>
+            <p class="text-xl md:text-2xl font-light mb-8 opacity-90">
+                Advancing Food Security Through Digital Services for SDGs
+            </p>
+            <a href="#references" class="bg-white text-[#1a237e] hover:bg-gray-100 font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                View References
+            </a>
+        </div>
+    </section>
+
+    <!-- 2. Featured Article Section: Overview, Objectives, Conclusion, and Author Details -->
+    <section id="overview" class="bg-white py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-gray-800 text-center mb-12">Complete Research Summary</h2>
+
+            <div class="flex flex-col lg:flex-row bg-gray-50 rounded-2xl shadow-2xl overflow-hidden">
+                
+                <!-- Left Panel: Author & Affiliation -->
+                <div class="lg:w-1/3 p-6 sm:p-10 bg-[#1a237e] text-white">
+                    <h3 class="text-2xl font-bold mb-4 border-b border-teal-500 pb-2">Author & Affiliation</h3>
+                    <div class="space-y-4">
+                        <p>
+                            <span class="block font-bold text-teal-300">Author:</span> 
+                            Parul
+                        </p>
+                        <p>
+                            <span class="block font-bold text-teal-300">College:</span> 
+                            College of Fisheries Science
+                        </p>
+                        <p>
+                            <span class="block font-bold text-teal-300">Institution:</span> 
+                            Chaudhary Charan Singh Haryana Agricultural University, Hisar – 125004, Haryana, India
+                        </p>
+                        <p>
+                            <span class="block font-bold text-teal-300">Email:</span> 
+                            <a href="mailto:parulsihag@hau.ac.in" class="underline hover:text-white">parulsihag@hau.ac.in</a>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Panel: Overview and Key Points -->
+                <div class="lg:w-2/3 p-6 sm:p-10">
+                    
+                    <!-- Overview -->
+                    <h4 class="text-2xl font-extrabold text-gray-900 mb-4">Overview</h4>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        Fisheries and aquaculture play a crucial role in ensuring global food and nutritional security. However, the sector faces significant challenges such as unstable water quality, disease outbreaks, feed inefficiency, and lack of real-time data. The **Internet of Things (IoT)** offers practical digital solutions to these challenges. IoT tools such as smart sensors, automated feeders, health monitors, and data-driven mobile platforms help farmers manage aquaculture systems efficiently by tracking water parameters, detecting diseases early, and improving resource use. IoT bridges the technological gap between farmers and digital innovation, promoting sustainability, transparency, and traceability in the aquaculture value chain.
+                    </p>
+
+                    <!-- Objectives -->
+                    <h4 class="text-2xl font-extrabold text-gray-900 mb-4 text-accent">Objectives</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2 mb-6 ml-4">
+                        <li>To promote smart aquaculture through **IoT-based technologies**.</li>
+                        <li>To improve feed utilization, water quality, and fish health management.</li>
+                        <li>To reduce losses through **real-time monitoring** and predictive analysis.</li>
+                        <li>To strengthen traceability and transparency in seafood markets.</li>
+                    </ul>
+
+                    <!-- Key Benefits -->
+                    <h4 class="text-2xl font-extrabold text-gray-900 mb-4">Key Benefits</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2 mb-6 ml-4 grid grid-cols-1 md:grid-cols-2 gap-x-6">
+                        <li>Increase in production efficiency</li>
+                        <li>Reduction in feed and electricity costs</li>
+                        <li>Eco-friendly and sustainable aquaculture practices</li>
+                        <li>Enhanced food safety and traceability</li>
+                        <li>Strengthened data-driven decision making</li>
+                    </ul>
+                    
+                    <!-- Future Prospects -->
+                    <h4 class="text-2xl font-extrabold text-gray-900 mb-4 text-accent">Future Prospects</h4>
+                    <p class="text-gray-700 mb-6 leading-relaxed border-t pt-4 border-gray-200">
+                        Future aquaculture systems will integrate **Artificial Intelligence (AI)** and **Machine Learning (ML)** with IoT to predict disease outbreaks, optimize feeding schedules, and automate entire farm operations. Collaborations among research institutes, startups, and government programs are vital for scaling these digital innovations to rural and coastal areas.
+                    </p>
+
+                    <!-- Conclusion -->
+                    <div class="citation-box bg-white p-4 rounded-lg shadow-inner mt-6">
+                        <h4 class="text-lg font-bold text-gray-900 mb-2">Conclusion</h4>
+                        <p class="text-gray-800 leading-relaxed">
+                            IoT-based aquaculture is a game changer for achieving **Blue Economy and Sustainable Development Goals (SDGs)**. By making aquaculture smart, efficient, and transparent, IoT ensures better livelihoods for fish farmers and contributes to global food security.
+                        </p>
+                        <p class="mt-3 italic text-sm text-gray-600">
+                            “Digital transformation in fisheries isn’t just about technology — it’s about empowering farmers with knowledge, connectivity, and sustainability.”
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. IoT Applications Table -->
+    <section id="applications" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl font-extrabold text-gray-800 text-center mb-12">Applications of IoT in Aquaculture</h2>
+
+        <div class="bg-white rounded-xl shadow-lg overflow-x-auto">
+            <table class="w-full custom-table text-gray-700">
+                <thead>
+                    <tr class="uppercase text-sm tracking-wider">
+                        <th class="rounded-tl-xl w-1/4">Area</th>
+                        <th class="w-1/2">IoT Use</th>
+                        <th class="rounded-tr-xl w-1/4">Result</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="font-semibold">Water Quality</td>
+                        <td>Sensors for pH, Dissolved Oxygen, and Temperature</td>
+                        <td>Real-time monitoring and better control</td>
+                    </tr>
+                    <tr>
+                        <td class="font-semibold">Feeding</td>
+                        <td>Smart automatic feeders</td>
+                        <td>Less feed waste, faster growth</td>
+                    </tr>
+                    <tr>
+                        <td class="font-semibold">Fish Health</td>
+                        <td>Biosensors and disease detection devices</td>
+                        <td>Early diagnosis and prevention</td>
+                    </tr>
+                    <tr>
+                        <td class="font-semibold">Market & Supply Chain</td>
+                        <td>Blockchain + IoT integration</td>
+                        <td>Safe, traceable, and transparent seafood trade</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 4. References Section (Replacing old Resources Section content) -->
+    <section id="references" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl font-extrabold text-gray-800 text-center mb-12 border-b-4 border-accent inline-block pb-1">References</h2>
+
+        <div class="bg-white p-8 rounded-2xl shadow-xl space-y-4">
+            <p class="text-gray-700 citation-box p-4">
+                1. FAO (2022). The State of World Fisheries and Aquaculture 2022: Towards Blue Transformation. Rome, Italy.
+            </p>
+            <p class="text-gray-700 citation-box p-4">
+                2. Belsare, A., & Sahu, B. (2020). Application of IoT in Smart Aquaculture Systems. Journal of Aquatic Research and Development, 11(3), 145–152.
+            </p>
+            <p class="text-gray-700 citation-box p-4">
+                3. Prathibha, S. R., & Rao, P. S. (2021). IoT-based Aquaculture Monitoring and Automation System. International Journal of Advanced Engineering Research and Science, 8(2), 1–6.
+            </p>
+            <p class="text-gray-700 citation-box p-4">
+                4. Singh, R. K., & Sharma, D. (2019). Smart Farming with IoT: Opportunities and Challenges in Aquaculture. Indian Journal of Fisheries Technology, 56(4), 45–53.
+            </p>
+            <p class="text-gray-700 citation-box p-4">
+                5. FAO & World Bank (2021). Digital Technologies in Fisheries and Aquaculture: A Review of Benefits and Challenges.
+            </p>
+        </div>
+    </section>
+    
+    <!-- 5. Contact / Call to Action Footer (Kept same for consistency) -->
+    <section id="contact" class="bg-gray-800 py-16">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-extrabold text-white mb-4">Collaborate on this Research</h2>
+            <p class="text-gray-300 mb-8">If you have any questions or collaboration opportunities related to this paper, please reach out to the author.</p>
+
+            <form id="subscribe-form" class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <input type="email" placeholder="Your Email Address" required class="w-full sm:w-80 p-4 rounded-xl border border-gray-600 bg-gray-700 text-white placeholder-gray-400 focus:ring-accent focus:border-accent">
+                <button type="submit" class="bg-accent text-white hover:bg-teal-700 font-bold py-4 px-8 rounded-xl shadow-xl transition duration-300 transform hover:scale-105">
+                    Contact Author
+                </button>
+            </form>
+            <p id="subscription-message" class="mt-4 text-sm text-green-400 hidden">Message will be sent to the author's email (parulsihag@hau.ac.in).</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2024 Research Paper: IoT-Driven Aquaculture. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        // Toggle Mobile Menu
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Handle Contact Form Submission (Mock)
+        document.getElementById('subscribe-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const messageElement = document.getElementById('subscription-message');
+            
+            // Mock success message display
+            messageElement.textContent = `Thank you! Your inquiry will be forwarded to ${document.querySelector('#overview a[href^="mailto"]').textContent}.`;
+            messageElement.classList.remove('hidden', 'text-green-400');
+            messageElement.classList.add('text-yellow-400'); // Use a warning color for mock feedback
+            
+            setTimeout(() => {
+                messageElement.classList.add('hidden');
+                e.target.reset(); // Clear the form
+            }, 4000);
+        });
+        
+        // Removed the Copy Citation JS as the focus is now on the full Reference list.
+    </script>
+
+</body>
+</html>
